@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Blackboard Ultra File Downloader",
+  "version": "1.0.0",
+  "description": "Adds a Download button to files (docx, pptx, pdf) in Blackboard Ultra.",
+  "permissions": ["downloads"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    {
+      "matches": ["https://*/ultra/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

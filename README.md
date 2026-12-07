@@ -1,0 +1,31 @@
+# Blackboard File Downloader
+
+A Chrome extension that adds a **Download** button to files (docx, pptx, pdf) in Blackboard Ultra, where the viewer shows no download button.
+
+It works on any Blackboard Ultra site (pages with `/ultra/` in the URL) and is meant only for files in courses you are enrolled in. The extension downloads a file the server already sends to your browser. If the server refuses to provide the file, nothing is downloaded.
+
+![Demo: the Download button added by the extension (illustration with a fictional course)](docs/screenshot.png)
+
+## Installation
+1. Click **Code → Download ZIP** on this page and extract the archive.
+2. Open `chrome://extensions` in Chrome.
+3. Turn on **Developer mode** (top right).
+4. Click **Load unpacked** and select the extracted folder.
+
+If a Blackboard page was already open, reload it after installing.
+
+## Usage
+Open a file in your course. A blue **⬇ Download** button appears in the top right of the page. Click it and the file is saved to your Downloads folder.
+
+## How it works
+The viewer shows the file inside an `iframe[src*="bbcswebdav"]`. The content script finds this iframe and adds the button. When you click it, the service worker downloads the file with `chrome.downloads`. It tries the URL without the query string first and falls back to the full `src`. The file name is read from the page title, because the URL does not contain it.
+
+## Permissions
+- `downloads`: to save the file.
+- No site permissions are requested. The content script runs only on `https://*/ultra/*` URLs, and the button appears only when the page has a `bbcswebdav` iframe.
+
+## Disclaimer
+Use this only for course material you are allowed to access. Respect your instructors' and institution's rules.
+
+## License
+MIT, see [LICENSE](LICENSE).
