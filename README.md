@@ -1,4 +1,4 @@
-# Blackboard File Downloader
+# File Downloader for Blackboard Ultra
 
 A Chrome extension that adds a **Download** button to files (docx, pptx, pdf) in Blackboard Ultra, where the viewer shows no download button.
 
@@ -7,7 +7,7 @@ It works on any Blackboard Ultra site (pages with `/ultra/` in the URL) and is m
 ![Demo: the Download button added by the extension (illustration with a fictional course)](docs/screenshot.png)
 
 ## Installation
-1. Download `Blackboard-File-Downloader-v1.0.0.zip` from the [latest release](https://github.com/tunjaymikayilzade/Blackboard-File-Downloader/releases/latest) (under **Assets**) and extract it.
+1. Download `Blackboard-File-Downloader-v1.0.1.zip` from the [latest release](https://github.com/tunjaymikayilzade/Blackboard-File-Downloader/releases/latest) (under **Assets**) and extract it.
 2. Open `chrome://extensions` in Chrome.
 3. Turn on **Developer mode** (top right).
 4. Click **Load unpacked** and select the extracted folder.
@@ -24,7 +24,11 @@ The viewer shows the file inside an `iframe[src*="bbcswebdav"]`. The content scr
 - `downloads`: to save the file.
 - No site permissions are requested. The content script runs only on `https://*/ultra/*` URLs, and the button appears only when the page has a `bbcswebdav` iframe.
 
+## Privacy
+No data is collected or sent anywhere. See [PRIVACY.md](PRIVACY.md).
+
 ## Disclaimer
+This is an independent project, not affiliated with or endorsed by Blackboard or Anthology.
 Use this only for course material you are allowed to access. Respect your instructors' and institution's rules.
 
 ## License
