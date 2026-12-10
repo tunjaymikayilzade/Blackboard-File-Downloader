@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "File Downloader for Blackboard Ultra",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Adds a Download button to course files in Blackboard Ultra. Not affiliated with Blackboard or Anthology.",
   "permissions": [
     "downloads"

@@ -51,7 +51,7 @@ function addButton(frame) {
         filename: pageFileName()
       },
       (res) => {
-        btn.textContent = res && res.ok ? "✔ Downloading" : "✖ Failed";
+        btn.textContent = res && res.ok ? "✔ Downloading" : res && res.canceled ? "⬇ Download" : "✖ Failed";
         setTimeout(() => (btn.textContent = "⬇ Download"), 2500);
       }
     );
