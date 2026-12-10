@@ -7,6 +7,15 @@ It works on any Blackboard Ultra site (pages with `/ultra/` in the URL) and is m
 ![Demo: the Download button added by the extension (illustration with a fictional course)](docs/screenshot.png)
 
 ## Installation
+
+### Option 1: Chrome Web Store (recommended)
+[**Install from the Chrome Web Store**](https://chromewebstore.google.com/detail/file-downloader-for-black/lfellhjggepjjamijbejfklmoeljpebn)
+
+Chrome may show a "Proceed with caution" notice because the extension is new and not yet widely used. The full source code is in this repository. Click **Continue to install** if you are comfortable with that.
+
+The same listing works in other Chromium browsers such as Brave and Vivaldi.
+
+### Option 2: Manual install from GitHub
 1. Download the extension ZIP from the [latest release](https://github.com/tunjaymikayilzade/Blackboard-File-Downloader/releases/latest) (under **Assets**) and extract it.
 2. Open `chrome://extensions` in Chrome.
 3. Turn on **Developer mode** (top right).
