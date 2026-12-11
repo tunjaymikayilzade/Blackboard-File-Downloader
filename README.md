@@ -16,7 +16,7 @@ Chrome may show a "Proceed with caution" notice because the extension is new and
 
 The same listing works in other Chromium browsers such as Brave, Vivaldi, Opera, Opera GX and Yandex Browser (desktop only).
 
-### Microsoft Edge
+#### Microsoft Edge
 [**Install from Microsoft Edge Add-ons**](https://microsoftedge.microsoft.com/addons/detail/dhaailcmdmjnicifphjejlplhfjdlpah)
 
 ### Option 2: Manual install from GitHub
