@@ -35,6 +35,15 @@ If a Blackboard page was already open, reload it after installing.
 ## Usage
 Open a file in your course. A blue **⬇ Download** button appears in the top right of the page. Click it and the file is saved to your Downloads folder.
 
+## Troubleshooting
+
+### Edge: a new tab shows "404 - File or directory not found"
+Microsoft Edge may try to open Word, PowerPoint and Excel files in the online Office viewer instead of downloading them, and the viewer cannot fetch files from Blackboard.
+
+1. Open `edge://settings/downloads`.
+2. Turn off **Open Office files in the browser**.
+3. Reload the Blackboard page and click **Download** again.
+
 ## How it works
 The viewer shows the file inside an `iframe[src*="bbcswebdav"]`. The content script finds this iframe and adds the button. When you click it, the service worker downloads the file with `chrome.downloads`. It tries the URL without the query string first and falls back to the full `src`. The file name is read from the page title, because the URL does not contain it.
 
