@@ -1,6 +1,6 @@
 # File Downloader for Blackboard Ultra
 
-A Chrome extension that adds a **Download** button to files (docx, pptx, pdf) in Blackboard Ultra, where the viewer shows no download button.
+A browser extension that adds a **Download** button to files (docx, pptx, pdf) in Blackboard Ultra, where the viewer shows no download button.
 
 It works on any Blackboard Ultra site (pages with `/ultra/` in the URL) and is meant only for files in courses you are enrolled in. The extension downloads a file the server already sends to your browser. If the server refuses to provide the file, nothing is downloaded.
 
@@ -18,6 +18,11 @@ The same listing works in other Chromium browsers such as Brave, Vivaldi, Opera,
 
 #### Microsoft Edge
 [**Install from Microsoft Edge Add-ons**](https://microsoftedge.microsoft.com/addons/detail/dhaailcmdmjnicifphjejlplhfjdlpah)
+
+#### Firefox
+[**Install from Firefox Add-ons**](https://addons.mozilla.org/en-US/firefox/addon/blackboard-ultra-downloader/)
+
+Requires Firefox 140 or newer on desktop.
 
 ### Option 2: Manual install from GitHub
 1. Download the extension ZIP from the [latest release](https://github.com/tunjaymikayilzade/Blackboard-File-Downloader/releases/latest) (under **Assets**) and extract it.
